@@ -1,0 +1,1 @@
+@echo off\r\njavac -d bin src/main/java/com/edtech/virtualclassroom/*.java\r\necho Compilation complete.

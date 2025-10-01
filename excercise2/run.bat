@@ -1,0 +1,1 @@
+@echo off\r\njava -cp bin com.edtech.virtualclassroom.Main

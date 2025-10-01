@@ -1,0 +1,5 @@
+package StrategyTextEditor;
+
+public interface TextFormatStrategy {
+    String format(String text);
+}
